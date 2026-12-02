@@ -1,16 +1,10 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import GalleryGrid, { type Photo } from "./GalleryGrid";
 
 export const metadata: Metadata = {
   title: "Gallery | Chaos Confections",
   description: "Wedding cakes, birthday cakes, sugar work, and bakes from the Chaos Confections kitchen.",
-};
-
-type Photo = {
-  title: string;
-  // path under /public
-  src: string;
 };
 
 const photos: Photo[] = [
@@ -37,8 +31,6 @@ const photos: Photo[] = [
   { title: "Coconut layer cake", src: "/gallery/coconut-layer.jpg" },
 ];
 
-const panelColors = ["bg-yellow", "bg-cyan", "bg-red", "bg-blue"];
-
 export default function GalleryPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
@@ -54,26 +46,7 @@ export default function GalleryPage() {
         Cakes
       </h2>
 
-      <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
-        {photos.map((photo, i) => (
-          <figure
-            key={photo.src}
-            className={`panel halftone flex flex-col overflow-hidden ${panelColors[i % panelColors.length]}`}
-          >
-            <div className="p-3 sm:p-4">
-              <div className="relative aspect-square overflow-hidden rounded-full border-4 border-ink bg-paper">
-                <Image
-                  src={photo.src}
-                  alt={photo.title}
-                  fill
-                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                  className="object-cover"
-                />
-              </div>
-            </div>
-          </figure>
-        ))}
-      </div>
+      <GalleryGrid photos={photos} />
 
       <div className="panel mt-14 flex flex-wrap items-center justify-between gap-6 bg-paper p-6 sm:p-8">
         <p className="max-w-lg text-lg">
