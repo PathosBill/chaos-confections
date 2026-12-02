@@ -71,9 +71,6 @@ export default function GalleryPage() {
                 />
               </div>
             </div>
-            <figcaption className="flex-1 border-t-4 border-ink bg-paper px-3 py-2 font-display text-sm tracking-wide sm:text-base">
-              {photo.title}
-            </figcaption>
           </figure>
         ))}
       </div>
