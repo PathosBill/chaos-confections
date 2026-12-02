@@ -51,7 +51,7 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <h1 className="sfx -rotate-1 font-display text-5xl text-cyan sm:text-7xl">
-        Our Story
+        About Me
       </h1>
 
       <div className="panel mt-10 bg-paper">
