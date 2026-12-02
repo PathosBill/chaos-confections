@@ -37,12 +37,8 @@ export default function GalleryPage() {
       <h1 className="sfx -rotate-1 font-display text-5xl text-yellow sm:text-7xl">
         The Gallery
       </h1>
-      <p className="balloon mt-6 max-w-xl text-lg">
-        A look at what comes out of the oven. Everything here is baked
-        in-house, in small batches, every day.
-      </p>
 
-      <h2 className="mt-14 font-display text-3xl tracking-wide sm:text-4xl">
+      <h2 className="mt-10 font-display text-3xl tracking-wide sm:text-4xl">
         Cakes
       </h2>
 
