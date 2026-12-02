@@ -50,7 +50,11 @@ export default function GalleryPage() {
         in-house, in small batches, every day.
       </p>
 
-      <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
+      <h2 className="mt-14 font-display text-3xl tracking-wide sm:text-4xl">
+        Cakes
+      </h2>
+
+      <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
         {photos.map((photo, i) => (
           <figure
             key={photo.src}
