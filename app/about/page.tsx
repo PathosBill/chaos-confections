@@ -3,7 +3,7 @@ import Squiggle from "@/components/Squiggle";
 
 export const metadata: Metadata = {
   title: "About | Chaos Confections",
-  description: "Our story, our manifesto, and how to find us.",
+  description: "Our story and our manifesto.",
 };
 
 const manifesto = [
@@ -113,18 +113,6 @@ export default function AboutPage() {
             </div>
           </div>
         ))}
-      </div>
-
-      <div className="mt-16 flex items-center gap-2">
-        <Squiggle color="blue" />
-        <h2 className="font-display text-3xl">Visit the bakery</h2>
-      </div>
-      <div className="panel mt-6 bg-paper p-6 text-lg">
-        <div>
-          <h3 className="font-display tracking-wide text-red">Address</h3>
-          <p className="mt-1">Crestview</p>
-          <p>Austin, TX</p>
-        </div>
       </div>
     </div>
   );
