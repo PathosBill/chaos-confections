@@ -10,7 +10,7 @@ const manifesto = [
   {
     color: "bg-red text-paper",
     title: "Baked from scratch, every time",
-    description: "No mixes, no shortcuts. If it's in the case, someone here made it by hand this morning.",
+    description: "No mixes, no shortcuts. I make everything by hand and with lots of love!",
   },
   {
     color: "bg-cyan",
