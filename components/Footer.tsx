@@ -26,9 +26,17 @@ export default function Footer() {
           </div>
         </div>
         <div>
-          <p className="font-display text-lg tracking-wide text-yellow">Located in</p>
-          <p className="mt-2">Crestview</p>
-          <p>Austin, TX</p>
+          <p className="font-display text-lg tracking-wide text-yellow">Contact me</p>
+          <p className="mt-2">
+            <a href="tel:+16144486191" className="underline decoration-2 underline-offset-4 hover:text-yellow">
+              (614) 448-6191
+            </a>
+          </p>
+          <p className="break-all">
+            <a href="mailto:chaosconfectionsatx@gmail.com" className="underline decoration-2 underline-offset-4 hover:text-yellow">
+              chaosconfectionsatx@gmail.com
+            </a>
+          </p>
         </div>
       </div>
       <div className="border-t-4 border-ink bg-ink px-6 py-3 text-center text-sm text-paper/80">
