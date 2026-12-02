@@ -60,14 +60,16 @@ export default function GalleryPage() {
             key={photo.src}
             className={`panel halftone flex flex-col overflow-hidden ${panelColors[i % panelColors.length]}`}
           >
-            <div className="relative aspect-square">
-              <Image
-                src={photo.src}
-                alt={photo.title}
-                fill
-                sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                className="object-cover"
-              />
+            <div className="p-3 sm:p-4">
+              <div className="relative aspect-square overflow-hidden rounded-full border-4 border-ink bg-paper">
+                <Image
+                  src={photo.src}
+                  alt={photo.title}
+                  fill
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
             </div>
             <figcaption className="flex-1 border-t-4 border-ink bg-paper px-3 py-2 font-display text-sm tracking-wide sm:text-base">
               {photo.title}
