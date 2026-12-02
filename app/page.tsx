@@ -48,11 +48,7 @@ export default function Home() {
               priority
             />
           </div>
-          <div className="balloon mt-8 max-w-md text-lg">
-            Beautifully unhinged baked goods. We stack it too high, frost it
-            too fast, and bake it fresh anyway — every single day.
-          </div>
-          <div className="mt-12 flex flex-wrap justify-center gap-4">
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link href="/gallery" className="btn bg-red text-paper">
               See the gallery
             </Link>
