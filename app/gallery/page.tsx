@@ -33,11 +33,8 @@ const photos: Photo[] = [
   { title: "Evergreen showpiece", src: "/gallery/evergreen-showpiece.jpg" },
   { title: "Sage cameo cake", src: "/gallery/sage-cameo.jpg" },
   { title: "Sugar flower wreath", src: "/gallery/sugar-flower-wreath.jpg" },
-  { title: "Sugar rose", src: "/gallery/sugar-rose.jpg" },
   { title: "Piped royal icing", src: "/gallery/piped-royal-icing.jpg" },
   { title: "Coconut layer cake", src: "/gallery/coconut-layer.jpg" },
-  { title: "Fresh-baked cookies", src: "/gallery/cookies.jpg" },
-  { title: "Loaf cakes", src: "/gallery/loaf-cakes.jpg" },
 ];
 
 const panelColors = ["bg-yellow", "bg-cyan", "bg-red", "bg-blue"];
