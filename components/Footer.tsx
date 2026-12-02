@@ -18,7 +18,7 @@ export default function Footer() {
               Chaos Confections
             </p>
             <p className="mt-2">
-              A little chaos, a lotta YUM!
+              A little chaos…a lot of YUM!
             </p>
             <div className="mt-4">
               <SocialBadges />
