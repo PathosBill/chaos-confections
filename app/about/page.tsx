@@ -6,24 +6,6 @@ export const metadata: Metadata = {
   description: "Meet Tony Wright, the baker behind Chaos Confections.",
 };
 
-const manifesto = [
-  {
-    color: "bg-red text-paper",
-    title: "Baked from scratch, every time",
-    description: "No mixes, no shortcuts. I make everything by hand and with lots of love!",
-  },
-  {
-    color: "bg-cyan",
-    title: "Local, whatever that means this week",
-    description: "Eggs, dairy, and fruit from farms within an hour — swapped whenever something better turns up.",
-  },
-  {
-    color: "bg-yellow",
-    title: "Too much is the right amount",
-    description: "An extra swirl, an extra layer, an extra flavor. We'd rather it be a little much than a little boring.",
-  },
-];
-
 const partners = [
   {
     kind: "Dairy",
@@ -109,21 +91,6 @@ export default function AboutPage() {
             </p>
           </div>
         </div>
-      </div>
-
-      <div className="mt-16 flex items-center gap-2">
-        <Squiggle color="red" />
-        <h2 className="font-display text-3xl">The manifesto</h2>
-      </div>
-      <div className="mt-6 grid gap-6 sm:grid-cols-3">
-        {manifesto.map((rule) => (
-          <div key={rule.title} className={`panel halftone p-5 ${rule.color}`}>
-            <h3 className="font-display text-xl leading-tight tracking-wide">
-              {rule.title}
-            </h3>
-            <p className="mt-3">{rule.description}</p>
-          </div>
-        ))}
       </div>
 
       <div className="mt-16 flex items-center gap-2">
