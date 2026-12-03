@@ -17,6 +17,13 @@ const photos = [
     width: 900,
     height: 1200,
   },
+  {
+    src: "/about/me-and-eddie-spence.jpg",
+    alt: "Tony in an apron standing next to royal icing master Eddie Spence, MBE",
+    caption: "Me and Eddie Spence, MBE",
+    width: 960,
+    height: 720,
+  },
 ];
 
 export default function AboutPage() {
@@ -83,7 +90,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="mt-12 grid gap-8 sm:grid-cols-2">
+      <div className="mt-12 grid items-start gap-8 sm:grid-cols-2">
         {photos.map((photo) => (
           <figure key={photo.src} className="panel bg-paper">
             <div className="p-3 sm:p-4">
