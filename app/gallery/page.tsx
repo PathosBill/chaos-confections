@@ -39,6 +39,7 @@ const photos: Photo[] = [
   { title: "Pink striped Ooh la la cake", src: "/gallery/pink-stripe-ooh-la-la.jpg" },
   { title: "Blue moon and stars cake", src: "/gallery/moon-and-stars.jpg" },
   { title: "Caterpillar birthday cake", src: "/gallery/caterpillar-birthday.jpg" },
+  { title: "True crime 30th birthday cake", src: "/gallery/true-crime-30th.jpg" },
 ];
 
 export default function GalleryPage() {
