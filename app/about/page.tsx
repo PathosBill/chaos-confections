@@ -6,29 +6,6 @@ export const metadata: Metadata = {
   description: "Meet Tony Wright, the baker behind Chaos Confections.",
 };
 
-const partners = [
-  {
-    kind: "Dairy",
-    name: "Hollow Creek Dairy",
-    description: "The butter in every croissant and the cream in every frosting.",
-  },
-  {
-    kind: "Eggs",
-    name: "Sunny Acre Farm",
-    description: "Pasture-raised eggs, delivered twice a week before we open.",
-  },
-  {
-    kind: "Fruit",
-    name: "Miller Family Orchard",
-    description: "Apples, peaches, and berries for the tarts and scones, whatever's in season.",
-  },
-  {
-    kind: "Flour",
-    name: "Riverbend Mill",
-    description: "Stone-ground flour for every cookie, cake, and croissant we bake.",
-  },
-];
-
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
@@ -112,17 +89,6 @@ export default function AboutPage() {
         <em>you never walk alone</em> (thanks L.F.C!). Please join me in supporting these Austin
         businesses:
       </p>
-      <div className="mt-6 grid gap-6 sm:grid-cols-2">
-        {partners.map((partner) => (
-          <div key={partner.name} className="panel bg-paper">
-            <p className="caption -ml-1 -mt-1 bg-cyan text-sm">{partner.kind}</p>
-            <div className="p-5 pt-3">
-              <h3 className="font-display text-xl tracking-wide">{partner.name}</h3>
-              <p className="mt-1 font-normal">{partner.description}</p>
-            </div>
-          </div>
-        ))}
-      </div>
     </div>
   );
 }
