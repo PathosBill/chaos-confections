@@ -1,4 +1,4 @@
-// placeholder profile URLs; swap in the bakery's real handles
+// Instagram is the real profile; Facebook and TikTok are still placeholders
 const socials = [
   {
     label: "Facebook",
@@ -24,7 +24,7 @@ const socials = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/chaosconfections",
+    href: "https://www.instagram.com/chaosconfections_atx",
     color: "bg-red",
     icon: (
       <g fill="none" stroke="currentColor" strokeWidth="2.2">
