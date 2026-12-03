@@ -86,7 +86,7 @@ export default function AboutPage() {
       </div>
       <p className="mt-4 max-w-xl text-lg font-normal">
         I like to partner locally whenever possible, since{" "}
-        <em>you never walk alone</em> (thanks L.F.C!). Please join me in supporting these Austin
+        <em>you never walk alone</em> (thanks LFC!). Please join me in supporting these Austin
         businesses:
       </p>
     </div>
