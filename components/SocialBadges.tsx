@@ -1,8 +1,8 @@
-// Instagram is the real profile; Facebook and TikTok are still placeholders
+// Instagram and Facebook are real profiles; TikTok is still a placeholder
 const socials = [
   {
     label: "Facebook",
-    href: "https://www.facebook.com/chaosconfections",
+    href: "https://www.facebook.com/share/1Gcvtdv4At/",
     color: "bg-cyan",
     icon: (
       <path
