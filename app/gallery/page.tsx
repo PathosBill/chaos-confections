@@ -33,6 +33,11 @@ const photos: Photo[] = [
   { title: "Ladybug picnic birthday table", src: "/gallery/ladybug-picnic-birthday.jpg" },
   { title: "White cake with piped rose border", src: "/gallery/piped-rose-border.jpg" },
   { title: "Royal icing fairy plaque", src: "/gallery/royal-icing-fairy.jpg" },
+  { title: "Black and white monogram tiers", src: "/gallery/black-white-monogram-tiers.jpg" },
+  { title: "Autumn rose wedding cake", src: "/gallery/autumn-rose-wedding.jpg" },
+  { title: "Pink striped Ooh la la cake", src: "/gallery/pink-stripe-ooh-la-la.jpg" },
+  { title: "Blue moon and stars cake", src: "/gallery/moon-and-stars.jpg" },
+  { title: "Caterpillar birthday cake", src: "/gallery/caterpillar-birthday.jpg" },
 ];
 
 export default function GalleryPage() {
