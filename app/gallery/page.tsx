@@ -21,7 +21,7 @@ const photos: Photo[] = [
   { title: "Art deco 70th birthday", src: "/gallery/art-deco-70th.jpg" },
   { title: "Twin birthday sheet cake", src: "/gallery/twin-birthday-sheet.jpg" },
   { title: "Weightlifter cake", src: "/gallery/weightlifter.jpg" },
-  { title: "Shark cake", src: "/gallery/shark.jpg" },
+  { title: "Shark cake", src: "/gallery/shark-cake.jpg" },
   { title: "Cartoon face cake", src: "/gallery/cartoon-face.jpg" },
   { title: "40th birthday cake", src: "/gallery/fortieth-birthday.jpg" },
   { title: "Evergreen showpiece", src: "/gallery/evergreen-showpiece.jpg" },
