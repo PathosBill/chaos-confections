@@ -29,6 +29,10 @@ const photos: Photo[] = [
   { title: "Sugar flower wreath", src: "/gallery/sugar-flower-wreath.jpg" },
   { title: "Piped royal icing", src: "/gallery/piped-royal-icing.jpg" },
   { title: "Coconut layer cake", src: "/gallery/coconut-layer.jpg" },
+  { title: "Ladybug cupcakes", src: "/gallery/ladybug-cupcakes.jpg" },
+  { title: "Ladybug picnic birthday table", src: "/gallery/ladybug-picnic-birthday.jpg" },
+  { title: "White cake with piped rose border", src: "/gallery/piped-rose-border.jpg" },
+  { title: "Royal icing fairy plaque", src: "/gallery/royal-icing-fairy.jpg" },
 ];
 
 export default function GalleryPage() {
