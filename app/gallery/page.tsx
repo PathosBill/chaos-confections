@@ -28,6 +28,7 @@ const photos: Photo[] = [
   { title: "Sage cameo cake", src: "/gallery/sage-cameo.jpg" },
   { title: "Sugar flower wreath", src: "/gallery/sugar-flower-wreath.jpg" },
   { title: "Piped royal icing", src: "/gallery/piped-royal-icing.jpg" },
+  { title: "Royal icing square cake", src: "/gallery/royal-icing-square-cake.jpg" },
   { title: "Coconut layer cake", src: "/gallery/coconut-layer.jpg" },
   { title: "Ladybug cupcakes", src: "/gallery/ladybug-cupcakes.jpg" },
   { title: "Ladybug picnic birthday table", src: "/gallery/ladybug-picnic-birthday.jpg" },
