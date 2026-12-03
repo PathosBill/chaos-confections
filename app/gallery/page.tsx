@@ -43,7 +43,17 @@ const cakePhotos: Photo[] = [
 ];
 
 // Add cookie and baked goods photos here, same format as above.
-const bakedGoodsPhotos: Photo[] = [];
+const bakedGoodsPhotos: Photo[] = [
+  { title: "Loaf batter in tins", src: "/gallery/loaf-batter-tins.jpg" },
+  { title: "Labeled wrapped loaves", src: "/gallery/labeled-wrapped-loaves.jpg" },
+  { title: "Glazed lemon poppyseed loaves", src: "/gallery/glazed-lemon-poppyseed-loaves.jpg" },
+  { title: "Sliced poppyseed loaf", src: "/gallery/sliced-poppyseed-loaf.jpg" },
+  { title: "Wrapped dark loaves", src: "/gallery/wrapped-dark-loaves.jpg" },
+  { title: "Banana bread in the pan with mini loaves", src: "/gallery/banana-bread-pan-and-minis.jpg" },
+  { title: "Banana bread loaves", src: "/gallery/banana-bread-loaves.jpg" },
+  { title: "Oatmeal chocolate chip cookies", src: "/gallery/oatmeal-chocolate-chip-cookies.jpg" },
+  { title: "Pumpkin pie with leaf crust", src: "/gallery/pumpkin-pie-leaf-crust.jpg" },
+];
 
 export default function GalleryPage() {
   return (
