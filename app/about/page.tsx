@@ -108,8 +108,8 @@ export default function AboutPage() {
         <h2 className="font-display text-3xl">Local partnerships</h2>
       </div>
       <p className="mt-4 max-w-xl text-lg font-normal">
-        I like to partner locally whenever possible, since you never walk
-        alone (thanks L.F.C!). Please join me in supporting these Austin
+        I like to partner locally whenever possible, since{" "}
+        <em>you never walk alone</em> (thanks L.F.C!). Please join me in supporting these Austin
         businesses:
       </p>
       <div className="mt-6 grid gap-6 sm:grid-cols-2">
