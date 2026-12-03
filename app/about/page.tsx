@@ -3,7 +3,7 @@ import Squiggle from "@/components/Squiggle";
 
 export const metadata: Metadata = {
   title: "About | Chaos Confections",
-  description: "Our story and our manifesto.",
+  description: "Meet Tony Wright, the baker behind Chaos Confections.",
 };
 
 const manifesto = [
@@ -55,26 +55,57 @@ export default function AboutPage() {
       </h1>
 
       <div className="panel mt-10 bg-paper">
-        <p className="caption -ml-1 -mt-1">Farmers market, 2016…</p>
+        <p className="caption -ml-1 -mt-1">Minerva, Ohio…</p>
         <div className="p-6 pt-8 sm:p-8">
           <p className="balloon text-xl leading-snug sm:text-2xl">
-            It started as one overloaded card table at the farmers market. It
-            has not calmed down since.
+            Hi, I’m Tony Wright, the baker behind Chaos Confections!
           </p>
           <div className="mt-12 space-y-4 text-lg font-normal leading-relaxed">
             <p>
-              Chaos Confections started in 2016 with one oven, a stack of
-              family recipes nobody followed exactly, and a card table at the
-              Riverton farmers market that collapsed twice under the weight of
-              too many cookies. What began as weekend baking turned into a
-              full-time habit — and in 2018 we opened the doors on Maple
-              Street.
+              I grew up in Minerva, a rural village in northeast Ohio, where I
+              was a total ham: always smiling and into anything creative. My
+              childhood was filled with farm stands, home-cooked feasts and
+              plenty of cakes, cookies and pies. Mom and Grammy Saling were
+              always baking and decorating heaps of cookies and cakes, and my
+              Aunt Jean was famous for her chocolate chip cookies.
             </p>
             <p>
-              Today our small team still shows up before sunrise to mix, roll,
-              and bake everything you&apos;ll find in the case. We never
-              figured out how to make things smaller or simpler, and at this
-              point we&apos;ve stopped trying.
+              After high school, I headed to The Ohio State University and
+              earned a bachelor’s degree in opera performance. Music is still a
+              big part of my life, from classic rock to opera, orchestral and
+              jazz… and, of course, Dolly!
+            </p>
+            <p>
+              I started baking in 2001 and learned cake decorating under
+              renowned cake artist Jan Kish of La Petite Fleur. In 2006 I moved
+              to New York City and launched “Cakes by Tony.” By the next year
+              my cakes were appearing regularly in bridal magazines, which led
+              to spots on Food Network Cake Challenge, TLC’s “Ultimate
+              Cake-Off” and several other Food Network segments with my amazing
+              friend Colette Peters.
+            </p>
+            <p>
+              In New York I also had the chance to assist some of the most
+              celebrated names in cake, including Rose Levy Beranbaum (author
+              of <em>The Cake Bible</em> and <em>The Bread Bible</em>), Margaret
+              Braun, Kate Sullivan, Lisa Mansour and, of course, the “Queen of
+              American Cake Decorating,” Colette Peters.
+            </p>
+            <p>
+              Royal icing soon became a special passion for me, and I twice
+              traveled to the UK for intensive training with world-renowned
+              master Eddie Spence, MBE, whose creations graced the tables of
+              the Royal Family for more than four decades.
+            </p>
+            <p>
+              In 2016, I made Crestview in Austin, Texas, my home. My love of
+              baking has only grown over the years… I love it nearly as much as
+              my little Shiba Inu, Yuki! We’ve truly built our community here
+              in Austin.
+            </p>
+            <p>
+              I’ve spent years tweaking and perfecting my recipes, and I’m so
+              happy to share them with you.
             </p>
           </div>
         </div>
