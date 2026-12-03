@@ -31,6 +31,13 @@ const photos = [
     width: 1200,
     height: 896,
   },
+  {
+    src: "/about/margaret-braun-cake.jpg",
+    alt: "Tony standing beside a towering art deco wedding cake in a grand ballroom",
+    caption: "Margaret Braun needed help with this one",
+    width: 600,
+    height: 800,
+  },
 ];
 
 export default function AboutPage() {
