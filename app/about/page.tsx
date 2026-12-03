@@ -24,6 +24,13 @@ const photos = [
     width: 960,
     height: 720,
   },
+  {
+    src: "/about/me-and-colette-peters.jpg",
+    alt: "Tony and Colette Peters smiling and holding a framed photo of a painted “Cake” sign",
+    caption: "Me and Colette Peters",
+    width: 1200,
+    height: 896,
+  },
 ];
 
 export default function AboutPage() {
