@@ -108,8 +108,9 @@ export default function AboutPage() {
         <h2 className="font-display text-3xl">Local partnerships</h2>
       </div>
       <p className="mt-4 max-w-xl text-lg font-normal">
-        We don&apos;t do this alone. These Riverton-area neighbors supply what
-        goes into the case every morning.
+        I like to partner locally whenever possible, since you never walk
+        alone (thanks L.F.C!). Please join me in supporting these Austin
+        businesses:
       </p>
       <div className="mt-6 grid gap-6 sm:grid-cols-2">
         {partners.map((partner) => (
