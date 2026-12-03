@@ -93,6 +93,16 @@ export default function AboutPage() {
         </div>
       </div>
 
+      <div className="panel halftone mt-16 bg-red p-5 text-paper">
+        <h3 className="font-display text-xl leading-tight tracking-wide">
+          Baked from scratch, every time
+        </h3>
+        <p className="mt-3">
+          No mixes, no shortcuts. I make everything by hand and with lots of
+          love!
+        </p>
+      </div>
+
       <div className="mt-16 flex items-center gap-2">
         <Squiggle color="yellow" />
         <h2 className="font-display text-3xl">Local partnerships</h2>
