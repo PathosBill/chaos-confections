@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "Wedding cakes, birthday cakes, sugar work, and bakes from the Chaos Confections kitchen.",
 };
 
-const photos: Photo[] = [
+const cakePhotos: Photo[] = [
   { title: "Four-tier wedding cake", src: "/gallery/wedding-four-tier.jpg" },
   { title: "Black and white rose tiers", src: "/gallery/black-white-rose-tiers.jpg" },
   { title: "Pink patterned tiers", src: "/gallery/pink-patterned-tiers.jpg" },
@@ -42,6 +42,9 @@ const photos: Photo[] = [
   { title: "True crime 30th birthday cake", src: "/gallery/true-crime-30th.jpg" },
 ];
 
+// Add cookie and baked goods photos here, same format as above.
+const bakedGoodsPhotos: Photo[] = [];
+
 export default function GalleryPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
@@ -53,7 +56,21 @@ export default function GalleryPage() {
         Cakes
       </h2>
 
-      <GalleryGrid photos={photos} />
+      <GalleryGrid photos={cakePhotos} />
+
+      <h2 className="mt-14 font-display text-3xl tracking-wide sm:text-4xl">
+        Cookies and Baked Goods
+      </h2>
+
+      {bakedGoodsPhotos.length > 0 ? (
+        <GalleryGrid photos={bakedGoodsPhotos} />
+      ) : (
+        <div className="panel halftone mt-6 bg-cyan p-6 sm:p-8">
+          <p className="caption font-display text-lg tracking-wide">
+            Photos coming soon!
+          </p>
+        </div>
+      )}
 
       <div className="panel mt-14 flex flex-wrap items-center justify-between gap-6 bg-paper p-6 sm:p-8">
         <p className="max-w-lg text-lg">
