@@ -1,10 +1,23 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Squiggle from "@/components/Squiggle";
 
 export const metadata: Metadata = {
   title: "About | Chaos Confections",
   description: "Meet Tony Wright, the baker behind Chaos Confections.",
 };
+
+// Photos of Tony shown under the bio. Add more by dropping a file in
+// public/about/ and adding an entry here.
+const photos = [
+  {
+    src: "/about/me-and-yuki.jpg",
+    alt: "Tony taking a selfie while his Shiba Inu, Yuki, sniffs the top of his head",
+    caption: "Me and Yuki",
+    width: 900,
+    height: 1200,
+  },
+];
 
 export default function AboutPage() {
   return (
@@ -68,6 +81,24 @@ export default function AboutPage() {
             </p>
           </div>
         </div>
+      </div>
+
+      <div className="mt-12 grid gap-8 sm:grid-cols-2">
+        {photos.map((photo) => (
+          <figure key={photo.src} className="panel bg-paper">
+            <div className="p-3 sm:p-4">
+              <Image
+                src={photo.src}
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                sizes="(min-width: 640px) 360px, 100vw"
+                className="h-auto w-full border-4 border-ink"
+              />
+            </div>
+            <figcaption className="caption -mb-1 -ml-1">{photo.caption}</figcaption>
+          </figure>
+        ))}
       </div>
 
       <div className="panel halftone mt-16 bg-red p-5 text-paper">
