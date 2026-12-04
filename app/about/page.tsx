@@ -50,9 +50,9 @@ export default function AboutPage() {
               I grew up in Minerva, a rural village in northeast Ohio, where I
               was a total ham: always smiling and into anything creative. My
               childhood was filled with farm stands, home-cooked feasts and
-              plenty of cakes, cookies and pies. Mom and Grammy Saling were
-              always baking and decorating heaps of cookies and cakes, and my
-              Aunt Jean was famous for her chocolate chip cookies.
+              plenty of cakes, cookies and pies. My mom and grandma Saling were constantly baking and
+              decorating heaps of cookies and cakes, and my Aunt Jean was
+              famous for her chocolate chip cookies.
             </p>
             <p>
               After high school, I headed to The Ohio State University and
