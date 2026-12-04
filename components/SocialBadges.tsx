@@ -1,4 +1,4 @@
-// Instagram and Facebook are real profiles; TikTok is still a placeholder
+// Instagram, Facebook and Etsy are real; TikTok is still a placeholder
 const socials = [
   {
     label: "Facebook",
@@ -32,6 +32,17 @@ const socials = [
         <circle cx="12" cy="12" r="4" />
         <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" />
       </g>
+    ),
+  },
+  {
+    label: "Etsy",
+    href: "https://chaosconfections.etsy.com",
+    color: "bg-paper",
+    icon: (
+      <path
+        d="M7 5h10v3.5h-2V7h-4v4h3.5v2.5H11V17h4v-1.5h2V19H7v-2h1.5V7H7z"
+        fill="currentColor"
+      />
     ),
   },
 ];
