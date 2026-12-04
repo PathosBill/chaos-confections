@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Squiggle from "@/components/Squiggle";
+import GalleryGrid, { type Photo } from "../gallery/GalleryGrid";
 
 export const metadata: Metadata = {
   title: "About | Chaos Confections",
@@ -9,34 +9,26 @@ export const metadata: Metadata = {
 
 // Photos of Tony shown under the bio. Add more by dropping a file in
 // public/about/ and adding an entry here.
-const photos = [
+const photos: Photo[] = [
   {
     src: "/about/me-and-yuki.jpg",
-    alt: "Tony taking a selfie while his Shiba Inu, Yuki, sniffs the top of his head",
+    title: "Tony taking a selfie while his Shiba Inu, Yuki, sniffs the top of his head",
     caption: "Me and Yuki",
-    width: 900,
-    height: 1200,
   },
   {
     src: "/about/me-and-eddie-spence.jpg",
-    alt: "Tony in an apron standing next to royal icing master Eddie Spence, MBE",
+    title: "Tony in an apron standing next to royal icing master Eddie Spence, MBE",
     caption: "Me and Eddie Spence, MBE",
-    width: 960,
-    height: 720,
   },
   {
     src: "/about/me-and-colette-peters.jpg",
-    alt: "Tony and Colette Peters smiling and holding a framed photo of a painted “Cake” sign",
+    title: "Tony and Colette Peters smiling and holding a framed photo of a painted “Cake” sign",
     caption: "Me and Colette Peters",
-    width: 1200,
-    height: 896,
   },
   {
     src: "/about/margaret-braun-cake.jpg",
-    alt: "Tony standing beside a towering art deco wedding cake in a grand ballroom",
+    title: "Tony standing beside a towering art deco wedding cake in a grand ballroom",
     caption: "Margaret Braun needed help with this one",
-    width: 600,
-    height: 800,
   },
 ];
 
@@ -104,23 +96,10 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="mt-12 grid items-start gap-8 sm:grid-cols-2">
-        {photos.map((photo) => (
-          <figure key={photo.src} className="panel bg-paper">
-            <div className="p-3 sm:p-4">
-              <Image
-                src={photo.src}
-                alt={photo.alt}
-                width={photo.width}
-                height={photo.height}
-                sizes="(min-width: 640px) 360px, 100vw"
-                className="h-auto w-full border-4 border-ink"
-              />
-            </div>
-            <figcaption className="caption -mb-1 -ml-1">{photo.caption}</figcaption>
-          </figure>
-        ))}
-      </div>
+      <GalleryGrid
+        photos={photos}
+        gridClassName="mt-12 grid grid-cols-2 items-start gap-4 sm:grid-cols-4 sm:gap-5"
+      />
 
       <div className="panel halftone mt-16 bg-red p-5 text-paper">
         <h3 className="font-display text-xl leading-tight tracking-wide">

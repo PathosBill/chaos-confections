@@ -7,11 +7,22 @@ export type Photo = {
   title: string;
   // path under /public
   src: string;
+  // optional visible caption under the thumbnail and in the viewer
+  caption?: string;
 };
 
 const panelColors = ["bg-yellow", "bg-cyan", "bg-red", "bg-blue"];
 
-export default function GalleryGrid({ photos }: { photos: Photo[] }) {
+const defaultGridClass =
+  "mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4";
+
+export default function GalleryGrid({
+  photos,
+  gridClassName = defaultGridClass,
+}: {
+  photos: Photo[];
+  gridClassName?: string;
+}) {
   const [open, setOpen] = useState<number | null>(null);
   const touchStartX = useRef<number | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -53,7 +64,7 @@ export default function GalleryGrid({ photos }: { photos: Photo[] }) {
 
   return (
     <>
-      <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
+      <div className={gridClassName}>
         {photos.map((p, i) => (
           <figure
             key={p.src}
@@ -78,6 +89,13 @@ export default function GalleryGrid({ photos }: { photos: Photo[] }) {
                 />
               </button>
             </div>
+            {p.caption && (
+              <figcaption className="px-3 pb-3 text-center sm:px-4 sm:pb-4">
+                <span className="inline-block border-2 border-ink bg-paper px-2 py-1 font-display text-xs leading-tight tracking-wide text-ink sm:text-sm">
+                  {p.caption}
+                </span>
+              </figcaption>
+            )}
           </figure>
         ))}
       </div>
@@ -128,10 +146,15 @@ export default function GalleryGrid({ photos }: { photos: Photo[] }) {
                   priority
                 />
               </div>
-              <figcaption className="mt-3 flex items-center justify-between">
+              <figcaption className="mt-3 flex items-center justify-between gap-3">
                 <span className="caption font-display text-sm tracking-wide sm:text-base">
                   {open! + 1} / {count}
                 </span>
+                {photo.caption && (
+                  <span className="border-2 border-ink bg-paper px-2 py-1 text-right font-display text-sm leading-tight tracking-wide text-ink sm:text-base">
+                    {photo.caption}
+                  </span>
+                )}
               </figcaption>
 
               <button
