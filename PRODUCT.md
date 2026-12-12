@@ -52,6 +52,7 @@ Serious, world-class cake craft in a playful package, now made easy to grab at a
 - ~40 real gallery photos in `public/gallery/`, plus more raw photos in `media/My cakes/`.
 - Photos of Tony with Eddie Spence, Colette Peters and a Margaret Braun cake in `public/about/`.
 - Concept references in `media/concepts/`.
+- One AI-generated concept image of a wrapped cookie: `public/images/cookie-wrapped-product.png` (prompt in `prompts/`). Wherever it appears on the site it must carry a visible **"Concept"** label, until a real photo replaces it.
 - **None on hand:** customer testimonials, reviews, pricing, press links, names of retail partners or ingredient suppliers, and photos of the wrapped treats or packaging. Do not fabricate them.
 
 ## Product Principles
