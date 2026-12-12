@@ -1,0 +1,104 @@
+{
+  "marketing_image": {
+    "meta": {
+      "spec_version": "1.0.0",
+      "title": "Chaos Confections Wrapped Cookie Product Shot",
+      "campaign": "individually_wrapped_cookies",
+      "brand_name": "Chaos Confections",
+      "usage_context": "web"
+    },
+    "subject": {
+      "type": "individually_wrapped_cookie",
+      "name": "Chaos Confections Chocolate Chunk Cookie",
+      "variant": "Brown Butter Chocolate Chunk",
+      "physical_properties": {
+        "dimensions": "large bakery-style cookie, about 4 inches across, thick and soft-centered",
+        "cookie_details": "golden-brown crinkled edges, glossy melted dark chocolate chunks, flakes of sea salt on top, slightly underbaked gooey center",
+        "packaging": "crystal-clear cellophane bag, heat-sealed flat edge at the top with a fine crimped seal, natural soft wrinkles and specular highlights in the plastic, cookie fully visible through the wrap",
+        "label": "round sticker label centered on the front of the clear bag, showing the Chaos Confections logo exactly as provided in the reference image",
+        "finish": "glossy clear plastic over a matte baked surface"
+      }
+    },
+    "props": {
+      "foreground": [
+        {
+          "type": "cookie_crumbs_and_chocolate_shards",
+          "count": 6,
+          "position": "front_left",
+          "notes": "a few scattered crumbs and small dark chocolate shards on the table, softly out of focus"
+        }
+      ],
+      "midground": [],
+      "background": [
+        {
+          "type": "stack_of_unwrapped_cookies",
+          "count": 3,
+          "position": "back_right",
+          "notes": "heavily blurred into creamy bokeh, adds depth"
+        },
+        {
+          "type": "small_glass_of_milk",
+          "count": 1,
+          "position": "back_left",
+          "notes": "very out of focus, cool highlights"
+        }
+      ]
+    },
+    "environment": {
+      "surface": {
+        "material": "wood",
+        "notes": "warm, rustic walnut tabletop with visible grain",
+        "reflection_strength": 0.15
+      },
+      "background": {
+        "color": "#1E3A6E",
+        "texture": "soft out-of-focus bakery interior",
+        "effect": "bokeh_soft"
+      },
+      "atmosphere": {
+        "mood": "warm, indulgent, freshly baked, artisan bakery",
+        "keywords": ["delicious", "homemade", "premium", "cozy", "mouthwatering"]
+      }
+    },
+    "camera": {
+      "angle": "three_quarter_front",
+      "framing": "close_up",
+      "focal_length_mm": 100,
+      "aperture": "f/2.0",
+      "depth_of_field": "shallow",
+      "focus_point": "the logo label and the front edge of the cookie are tack sharp; background falls into smooth creamy bokeh"
+    },
+    "lighting": {
+      "key_light_direction": "three_quarter_left",
+      "key_light_intensity": "high",
+      "key_light_quality": "soft window light",
+      "fill_light_direction": "right",
+      "fill_light_intensity": "low",
+      "rim_light": true,
+      "rim_light_notes": "subtle backlight to make the clear cellophane edges glow",
+      "color_temperature": "warm"
+    },
+    "brand": {
+      "logo_asset": "public/logo-cutout.png",
+      "logo_description": "circular badge: bearded chef in white toque holding a whisk with whipped cream, layered blue mountain stripes, yellow lightning bolts, bold orange 'CHAOS' arched on top and 'CONFECTIONS' arched on bottom, navy outer ring",
+      "primary_colors": ["#E8641E", "#1E3A6E", "#4A90D9", "#F5D90A"],
+      "must_match_assets": ["public/logo-cutout.png"],
+      "forbidden_changes": [
+        "do_not_change_logo",
+        "do_not_change_brand_name",
+        "do_not_misspell_CHAOS_CONFECTIONS",
+        "no_additional_text_or_watermarks"
+      ]
+    },
+    "style": {
+      "medium": "photorealistic commercial food photography",
+      "quality": "high-end editorial, sharp detail, natural color grading"
+    },
+    "controls": {
+      "lock_subject_geometry": true,
+      "lock_logo_and_label": true,
+      "allow_background_variation": true,
+      "allow_prop_relayout": "small_only"
+    }
+  }
+}
