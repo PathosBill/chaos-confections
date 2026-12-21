@@ -19,9 +19,12 @@ const defaultGridClass =
 export default function GalleryGrid({
   photos,
   gridClassName = defaultGridClass,
+  shape = "round",
 }: {
   photos: Photo[];
   gridClassName?: string;
+  // "round" crops to a circle; "page" keeps a tall rectangle (magazine pages)
+  shape?: "round" | "page";
 }) {
   const [open, setOpen] = useState<number | null>(null);
   const touchStartX = useRef<number | null>(null);
@@ -78,14 +81,14 @@ export default function GalleryGrid({
                   setOpen(i);
                 }}
                 aria-label={`View larger: ${p.title}`}
-                className="group relative block aspect-square w-full cursor-zoom-in overflow-hidden rounded-full border-4 border-ink bg-paper focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-ink"
+                className={`group relative block w-full cursor-zoom-in overflow-hidden ${shape === "page" ? "aspect-[3/4]" : "aspect-square rounded-full"} border-4 border-ink bg-paper focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-ink`}
               >
                 <Image
                   src={p.src}
                   alt={p.title}
                   fill
                   sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  className={`${shape === "page" ? "object-cover object-top" : "object-cover"} transition-transform duration-300 group-hover:scale-105`}
                 />
               </button>
             </div>
