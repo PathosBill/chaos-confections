@@ -32,6 +32,21 @@ const photos: Photo[] = [
   },
 ];
 
+// Magazine features, shown under "Selected Press". Files live in
+// public/about/press/.
+const press: Photo[] = [
+  { src: "/about/press/winter-blue-cake.jpg", title: "Magazine page, “Winter” wedding theme, featuring a hand-painted blue fondant cake with sugar snow by Cakes by Tony" },
+  { src: "/about/press/bridal-guide-2008-black-white.jpg", title: "Bridal Guide, Sept/Oct 2008, “Black & White” color scheme page featuring a monogrammed black and white cake by Cakes by Tony", caption: "Bridal Guide, 2008" },
+  { src: "/about/press/brides-2008-ooh-la-la.jpg", title: "Brides, May/June 2008, “12 new ideas for cake toppers” page featuring a pink striped “Ooh la la!” cake with an Eiffel Tower topper by Cakes by Tony", caption: "Brides, 2008" },
+  { src: "/about/press/orange-flower-cake.jpg", title: "Magazine page featuring an orange cake with large white gum-paste flowers by Tony Wright, New York City" },
+  { src: "/about/press/brides-2009-green-day.jpg", title: "Brides, July/August 2009, “Green Day” page featuring a two-tier climbing-vine cake by Cakes by Tony", caption: "Brides, 2009" },
+  { src: "/about/press/brides-2008-stand-and-deliver.jpg", title: "Brides, November/December 2008, “Stand and deliver” page featuring a yellow tiered cake on a pedestal by Cakes by Tony", caption: "Brides, 2008" },
+  { src: "/about/press/bridal-guide-2009-modern.jpg", title: "Bridal Guide, July/Aug 2009, “Modern” reception ideas page featuring a black and white graphic cake by Cakes by Tony", caption: "Bridal Guide, 2009" },
+  { src: "/about/press/american-cake-decorating-2015.jpg", title: "American Cake Decorating, July/August 2015, feature on Tony Wright of Cakes by Tony with a green royal icing showpiece", caption: "American Cake Decorating, 2015" },
+  { src: "/about/press/brides-2008-top-notes.jpg", title: "Brides, November/December 2008, “Top notes” cake toppers page featuring cakes by Cakes by Tony", caption: "Brides, 2008" },
+  { src: "/about/press/bridal-guide-2009-dress-rehearsal.jpg", title: "Bridal Guide, Jan/Feb 2009, “Dress Rehearsal” page featuring a black and white cake by Cakes by Tony", caption: "Bridal Guide, 2009" },
+];
+
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
@@ -99,6 +114,16 @@ export default function AboutPage() {
       <GalleryGrid
         photos={photos}
         gridClassName="mt-12 grid grid-cols-2 items-start gap-4 sm:grid-cols-4 sm:gap-5"
+      />
+
+      <div className="mt-16 flex items-center gap-2">
+        <Squiggle color="cyan" />
+        <h2 className="font-display text-3xl">Selected Press</h2>
+      </div>
+      <GalleryGrid
+        photos={press}
+        shape="page"
+        gridClassName="mt-6 grid grid-cols-2 items-start gap-4 sm:grid-cols-3 sm:gap-5"
       />
 
       <div className="panel halftone mt-16 bg-red p-5 text-paper">
