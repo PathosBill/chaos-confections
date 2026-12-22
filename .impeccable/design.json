@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T03:28:19+00:00",
+  "title": "Design System: Chaos Confections",
+  "extensions": {
+    "colorMeta": {
+      "printers-ink": {
+        "role": "neutral",
+        "displayName": "Printer's Ink",
+        "canonical": "#0a1c30",
+        "oklch": "oklch(22.3% 0.046 253)",
+        "tonalRamp": [
+          "#050c14",
+          "#132539",
+          "#304155",
+          "#4f5f72",
+          "#707f91",
+          "#92a0b1",
+          "#b9c5d4",
+          "#eaeff5"
+        ]
+      },
+      "newsprint-sky": {
+        "role": "neutral",
+        "displayName": "Newsprint Sky",
+        "canonical": "#dff3fb",
+        "oklch": "oklch(95.2% 0.024 224)",
+        "tonalRamp": [
+          "#090c0d",
+          "#1d2629",
+          "#374246",
+          "#546065",
+          "#728085",
+          "#92a1a8",
+          "#b6c8cf",
+          "#e6f0f4"
+        ]
+      },
+      "panel-white": {
+        "role": "neutral",
+        "displayName": "Panel White",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ]
+      },
+      "caption-yellow": {
+        "role": "primary",
+        "displayName": "Caption Yellow",
+        "canonical": "#ffd23f",
+        "oklch": "oklch(87.9% 0.162 91)",
+        "tonalRamp": [
+          "#120a00",
+          "#352000",
+          "#553c00",
+          "#765900",
+          "#9a7900",
+          "#bf9a06",
+          "#eabf30",
+          "#ffedb4"
+        ]
+      },
+      "pow-red": {
+        "role": "primary",
+        "displayName": "POW! Red",
+        "canonical": "#e8401c",
+        "oklch": "oklch(61.8% 0.210 33)",
+        "tonalRamp": [
+          "#1e0100",
+          "#540000",
+          "#7f0000",
+          "#ac1d00",
+          "#dc3915",
+          "#ff6647",
+          "#ff977a",
+          "#ffded0"
+        ]
+      },
+      "ben-day-cyan": {
+        "role": "secondary",
+        "displayName": "Ben-Day Cyan",
+        "canonical": "#3fb6e8",
+        "oklch": "oklch(73.2% 0.126 230)",
+        "tonalRamp": [
+          "#000d16",
+          "#002942",
+          "#004765",
+          "#00678b",
+          "#1a88b3",
+          "#37acdc",
+          "#6bd2ff",
+          "#ccf6ff"
+        ]
+      },
+      "hero-blue": {
+        "role": "secondary",
+        "displayName": "Hero Blue",
+        "canonical": "#1f5fa8",
+        "oklch": "oklch(48.5% 0.133 255)",
+        "tonalRamp": [
+          "#010b1c",
+          "#002252",
+          "#053f7b",
+          "#1e5ea6",
+          "#497fc1",
+          "#73a1dc",
+          "#a0c7f8",
+          "#e1f0ff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page titles only, as outlined SFX lettering."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card names, panel headings, form labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default short copy (Comic Neue 700)."
+      },
+      "body-long": {
+        "displayName": "Body Long",
+        "purpose": "Multi-paragraph reading (Comic Neue 400)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel",
+        "value": "6px 6px 0 var(--ink)",
+        "purpose": "Panels, cards, gallery tiles, lightbox frame."
+      },
+      {
+        "name": "button",
+        "value": "4px 4px 0 var(--ink)",
+        "purpose": "Buttons at rest; focused inputs."
+      },
+      {
+        "name": "button-hover",
+        "value": "5px 5px 0 var(--ink)",
+        "purpose": "Button hover, with a 1px lift."
+      },
+      {
+        "name": "button-active",
+        "value": "0 0 0 var(--ink)",
+        "purpose": "Button pressed into its shadow (translate 4px,4px)."
+      },
+      {
+        "name": "control-small",
+        "value": "3px 3px 0 var(--ink)",
+        "purpose": "Round lightbox controls."
+      },
+      {
+        "name": "sfx-text",
+        "value": "5px 5px 0 var(--ink)",
+        "purpose": "text-shadow on SFX titles."
+      }
+    ],
+    "motion": [
+      {
+        "name": "press",
+        "value": "80ms ease",
+        "purpose": "Button transform and shadow; disabled under prefers-reduced-motion."
+      },
+      {
+        "name": "photo-zoom",
+        "value": "300ms (Tailwind default ease)",
+        "purpose": "Gallery thumbnail scale(1.05) on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action on a surface: Order a cake, See the gallery, Send It.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Order a cake</button>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-btn{display:inline-block;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:.7rem 1.5rem;font-family:'Luckiest Guy',sans-serif;font-size:1.15rem;letter-spacing:.03em;line-height:1.2;cursor:pointer;transition:transform 80ms ease,box-shadow 80ms ease}.ds-btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}.ds-btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}.ds-btn:focus-visible{outline:3px dashed var(--red);outline-offset:3px}.ds-btn-primary{background:var(--red);color:var(--paper)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Paired secondary action on yellow or white panels.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">See the gallery</button>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-btn{display:inline-block;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:.7rem 1.5rem;font-family:'Luckiest Guy',sans-serif;font-size:1.15rem;letter-spacing:.03em;line-height:1.2;cursor:pointer;transition:transform 80ms ease,box-shadow 80ms ease}.ds-btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}.ds-btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}.ds-btn:focus-visible{outline:3px dashed var(--red);outline-offset:3px}.ds-btn-secondary{background:var(--paper);color:var(--ink)}"
+    },
+    {
+      "name": "Button on Blue",
+      "kind": "button",
+      "refersTo": "button-on-blue",
+      "description": "Action on Hero Blue panels.",
+      "html": "<div class=\"ds-blue\"><button class=\"ds-btn ds-btn-yellow\">Get in touch</button></div>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-btn{display:inline-block;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:.7rem 1.5rem;font-family:'Luckiest Guy',sans-serif;font-size:1.15rem;letter-spacing:.03em;line-height:1.2;cursor:pointer;transition:transform 80ms ease,box-shadow 80ms ease}.ds-btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}.ds-btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}.ds-btn:focus-visible{outline:3px dashed var(--red);outline-offset:3px}.ds-blue{background:var(--blue);padding:24px}.ds-btn-yellow{background:var(--yellow);color:var(--ink)}"
+    },
+    {
+      "name": "Caption Box",
+      "kind": "chip",
+      "refersTo": "caption",
+      "description": "Narrator caption and panel label.",
+      "html": "<span class=\"ds-caption\">Meanwhile, in Austin, Texas…</span>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-caption{display:inline-block;border:3px solid var(--ink);background:var(--yellow);padding:.35rem .75rem;text-transform:uppercase;letter-spacing:.02em;font-family:'Luckiest Guy',sans-serif}"
+    },
+    {
+      "name": "Feature Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Comic panel with corner caption, used for product cards.",
+      "html": "<div class=\"ds-panel ds-cyan\"><p class=\"ds-caption\">Cakes &amp; Cupcakes</p><p class=\"ds-copy\">Custom from start to finish. Let your imagination run a bit wild and we'll take care of the rest!</p></div>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-panel{border:4px solid var(--ink);background:var(--paper);box-shadow:6px 6px 0 var(--ink);max-width:340px}.ds-cyan{background-color:var(--cyan);background-image:radial-gradient(rgba(10,28,48,.22) 2px,transparent 2.2px);background-size:12px 12px;}.ds-caption{display:inline-block;margin:-4px 0 0 -4px;border:3px solid var(--ink);background:var(--yellow);padding:.35rem .75rem;font-family:'Luckiest Guy',sans-serif;font-size:1.25rem;letter-spacing:.02em}.ds-copy{margin:0;padding:16px 20px 20px;font-size:1.125rem;line-height:1.375}"
+    },
+    {
+      "name": "Speech Balloon",
+      "kind": "custom",
+      "refersTo": "balloon",
+      "description": "Tony speaking first-person.",
+      "html": "<p class=\"ds-balloon\">Hi, I’m Tony Wright, the baker behind Chaos Confections!</p>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-balloon{position:relative;margin:0 0 30px;border:3px solid var(--ink);border-radius:999px/70%;background:var(--paper);padding:1.25rem 2rem;font-size:1.25rem}.ds-balloon::after{content:'';position:absolute;left:18%;bottom:-22px;width:26px;height:24px;background:var(--paper);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);clip-path:polygon(0 0,100% 0,100% 100%);transform:skewX(-25deg)}.ds-balloon::before{content:'';position:absolute;left:calc(18% + 3px);bottom:-3px;width:22px;height:6px;background:var(--paper);z-index:1}"
+    },
+    {
+      "name": "SFX Title",
+      "kind": "custom",
+      "description": "Outlined, tilted page h1.",
+      "html": "<h1 class=\"ds-sfx\">The Gallery</h1>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-sfx{margin:0;font-family:'Luckiest Guy',sans-serif;font-weight:400;font-size:4.5rem;line-height:1;color:var(--yellow);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--ink);letter-spacing:.02em;transform:rotate(-1deg)}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact form field with label.",
+      "html": "<label class=\"ds-label\" for=\"ds-n\">Name</label><input id=\"ds-n\" class=\"ds-input\" type=\"text\">",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-label{display:block;font-family:'Luckiest Guy',sans-serif;letter-spacing:.025em}.ds-input{margin-top:4px;width:100%;max-width:320px;box-sizing:border-box;border:3px solid var(--ink);background:var(--paper);padding:.5rem .75rem;font:400 1rem 'Comic Neue',sans-serif;color:var(--ink);outline:none}.ds-input:focus,.ds-input:focus-visible{background:rgba(255,210,63,.3);box-shadow:4px 4px 0 var(--ink)}"
+    },
+    {
+      "name": "Nav Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Sticky yellow masthead with wordmark and links.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-mark\">Chaos Confections</span><span class=\"ds-links\"><a href=\"#\">Home</a><a href=\"#\">Gallery</a><a href=\"#\">About</a><a href=\"#\">Contact</a></span></nav>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;background:var(--yellow);border-bottom:4px solid var(--ink);padding:8px 24px;font-family:'Luckiest Guy',sans-serif;letter-spacing:.025em}.ds-mark{font-size:1.875rem}.ds-links{display:flex;gap:4px;font-size:1.125rem}.ds-links a{border:3px solid transparent;padding:.25rem .625rem;color:var(--ink);text-decoration:none}.ds-links a:hover{border-color:var(--ink);background:var(--red);color:var(--paper)}.ds-links a:focus-visible{outline:3px dashed var(--red);outline-offset:3px}.ds-links a:active{transform:translate(1px,1px)}"
+    },
+    {
+      "name": "Social Badge",
+      "kind": "button",
+      "refersTo": "social-badge",
+      "description": "Round pressable sticker linking to a social profile.",
+      "html": "<a class=\"ds-badge\" href=\"#\" aria-label=\"Chaos Confections on Instagram\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"><rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/></g></svg></a>",
+      "css": ":host{--ink:#0a1c30;--page:#dff3fb;--paper:#fff;--yellow:#ffd23f;--red:#e8401c;--cyan:#3fb6e8;--blue:#1f5fa8;font-family:'Comic Neue',ui-sans-serif,sans-serif;font-weight:700;color:var(--ink)}.ds-badge{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:9999px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:var(--red);color:var(--ink);transition:transform 80ms ease,box-shadow 80ms ease}.ds-badge:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}.ds-badge:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}.ds-badge:focus-visible{outline:3px dashed var(--red);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sunday Funnies Bakery",
+    "overview": "**Creative North Star: \"The Sunday Funnies Bakery\"**\n\nThe site is drawn like a newspaper comic strip from a neighborhood bakery. Every surface is a panel with a heavy ink border and a hard offset shadow, printed on a sky-blue page with a fine Ben-Day dot screen. Narrator caption boxes set the scene (\"Meanwhile, in Austin, Texas…\", \"Minerva, Ohio…\"), speech balloons carry Tony's own voice, and page titles shout in outlined sound-effect lettering. The mood is warm, neighborly and funny, the paper you read at the kitchen table, not a superhero blockbuster.\n\nThe comic is the frame, not the subject. The cake photos are the real art, and the comic devices exist to present them: round \"portrait\" crops sit inside dotted color panels, the way a strip spotlights its star. The chaos lives in the frame (tilted titles, bursts of primary color, lightning-bolt markers) so the work inside it can read as precise and serious.\n\nThe palette is a four-color print run: navy ink, three loud primaries (yellow, red, cyan) and one royal blue, on newsprint sky and panel white. Everything is flat ink. Depth comes from offset shadows and dot screens, never from light.",
+    "keyCharacteristics": [
+      "Heavy ink borders on everything (3–4px Printer's Ink)",
+      "Hard, solid offset shadows that buttons \"sink into\" when pressed",
+      "Ben-Day halftone dots on the page and on colored panels",
+      "Comic devices with fixed jobs: caption = narrator/label, balloon = Tony speaking, SFX = page title",
+      "Square panels; round shapes only for photos, badges and balloons",
+      "Two type voices: Luckiest Guy shouts, Comic Neue talks"
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "Text, borders and shadows all use Printer's Ink. No grays, and no second outline color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Panel Rotation Rule",
+        "body": "When panels repeat (gallery tiles), their fills cycle Caption Yellow → Ben-Day Cyan → POW! Red → Hero Blue in that order, so neighbors never match.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Luckiest Guy shouts and Comic Neue talks. Never set paragraphs in Luckiest Guy, and never use Comic Neue for a page title.",
+        "section": "typography"
+      },
+      {
+        "name": "The Misregistration Rule",
+        "body": "Every shadow is solid Printer's Ink, offset down and to the right, with zero blur. Pressing a button removes the offset so the button lands in its shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** frame content in `.panel`: a 4px Printer's Ink border plus a `6px 6px 0` ink shadow.",
+      "**Do** cycle repeated panel fills Caption Yellow → Ben-Day Cyan → POW! Red → Hero Blue, and add `.halftone` dots on colored fills.",
+      "**Do** give each page exactly one `.sfx` h1, tilted −1° and filled in a primary color.",
+      "**Do** keep each comic device to its job: captions narrate or label, balloons are Tony speaking first-person, and the Squiggle bolt marks section headings.",
+      "**Do** set long reading text in Comic Neue 400 at 1.125rem / 1.625, and keep 700 for short copy.",
+      "**Do** keep photos round inside square panels, and show the whole photo uncropped (object-contain) in the lightbox.",
+      "**Do** use POW! Red for the main action on a surface, and Caption Yellow buttons on Hero Blue panels."
+    ],
+    "donts": [
+      "**Don't** use blurred, soft or colored shadows on content. Shadows are solid Printer's Ink with zero blur; the lightbox scrim is the only blur.",
+      "**Don't** round panels, buttons, captions or inputs. Corners stay 0px; rounding is only for photos, badges, the logo and balloons.",
+      "**Don't** introduce grays or pure black. All neutrals are Printer's Ink, Newsprint Sky or Panel White.",
+      "**Don't** set paragraphs in Luckiest Guy, or headings in Comic Neue.",
+      "**Don't** set small body text in Panel White on POW! Red (#ffffff on #e8401c is about 4:1, below AA for small text). Keep white-on-red to button labels and large headings, or use Hero Blue (about 6.4:1) behind white body copy.",
+      "**Don't** let the comic devices crowd the cake photos. The frame is loud so the work can be the star."
+    ]
+  }
+}
