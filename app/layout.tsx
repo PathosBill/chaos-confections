@@ -1,25 +1,30 @@
 import type { Metadata, Viewport } from "next";
-import { Comic_Neue, Luckiest_Guy } from "next/font/google";
+import { Alfa_Slab_One, Anton, Work_Sans } from "next/font/google";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
-const luckiestGuy = Luckiest_Guy({
-  variable: "--font-luckiest-guy",
+const alfaSlab = Alfa_Slab_One({
+  variable: "--font-alfa-slab",
   weight: "400",
   subsets: ["latin"],
 });
 
-const comicNeue = Comic_Neue({
-  variable: "--font-comic-neue",
-  weight: ["400", "700"],
+const anton = Anton({
+  variable: "--font-anton",
+  weight: "400",
+  subsets: ["latin"],
+});
+
+const workSans = Work_Sans({
+  variable: "--font-work-sans",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
   title: "Chaos Confections",
   description:
-    "Beautifully unhinged cookies, cakes, and cake breads, baked fresh daily in Austin, TX.",
+    "Individually wrapped treats and custom cakes from Crestview, Austin, TX.",
 };
 
 export const viewport: Viewport = {
@@ -30,7 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${luckiestGuy.variable} ${comicNeue.variable} h-full antialiased`}
+      className={`${alfaSlab.variable} ${anton.variable} ${workSans.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
         <NavBar />

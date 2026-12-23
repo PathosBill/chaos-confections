@@ -1,39 +1,61 @@
 @import "tailwindcss";
 
+/* Spot inks from DESIGN.md */
 :root {
-  --ink: #0a1c30;
-  --page: #dff3fb;
-  --paper: #ffffff;
-  --yellow: #ffd23f;
-  --red: #e8401c;
-  --cyan: #3fb6e8;
-  --blue: #1f5fa8;
+  --ink: #1f1a2e;
+  --stock: #f4ecd8;
+  --stock-shadow: #e6dabd;
+  --orange: #ef5f2f;
+  --gold: #f4b63a;
+  --bluebonnet: #3b57a3;
+  --agave: #2e8a7e;
+
+  /* Older names still used by Gallery, About and Contact */
+  --page: var(--stock);
+  --paper: var(--stock);
+  --yellow: var(--gold);
+  --red: var(--orange);
+  --cyan: var(--agave);
+  --blue: var(--bluebonnet);
 }
 
 @theme inline {
   --color-ink: var(--ink);
+  --color-stock: var(--stock);
+  --color-stock-shadow: var(--stock-shadow);
+  --color-orange: var(--orange);
+  --color-gold: var(--gold);
+  --color-bluebonnet: var(--bluebonnet);
+  --color-agave: var(--agave);
   --color-page: var(--page);
   --color-paper: var(--paper);
   --color-yellow: var(--yellow);
   --color-red: var(--red);
   --color-cyan: var(--cyan);
   --color-blue: var(--blue);
-  --font-display: var(--font-luckiest-guy);
-  --font-sans: var(--font-comic-neue);
+  --font-display: var(--font-alfa-slab), serif;
+  --font-billing: var(--font-anton), Impact, sans-serif;
+  --font-sans: var(--font-work-sans), ui-sans-serif, sans-serif;
+}
+
+html {
+  scroll-padding-top: 5rem;
 }
 
 body {
   color: var(--ink);
-  font-family: var(--font-comic-neue), ui-sans-serif, sans-serif;
-  font-weight: 700;
-  background-color: var(--page);
-  background-image: radial-gradient(rgba(31, 95, 168, 0.18) 1.5px, transparent 1.6px);
-  background-size: 14px 14px;
+  background-color: var(--stock);
+  font-family: var(--font-work-sans), ui-sans-serif, sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.5;
 }
 
+/* gold ring with an ink ring inside it, so it shows on every ink */
 :focus-visible {
-  outline: 3px dashed var(--red);
+  outline: 3px solid var(--gold);
   outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--ink);
 }
 
 /* in the components layer so Tailwind utilities (bg-*, p-*) can override them */
@@ -49,12 +71,6 @@ body {
   .halftone {
     background-image: radial-gradient(rgba(10, 28, 48, 0.22) 2px, transparent 2.2px);
     background-size: 12px 12px;
-  }
-
-  /* home hero: flat dot pattern only, no glow */
-  .halftone-burst {
-    background-image: radial-gradient(rgba(232, 64, 28, 0.45) 3px, transparent 3.3px);
-    background-size: 14px 14px;
   }
 
   /* narrator caption box */
@@ -117,30 +133,151 @@ body {
     );
   }
 
-  /* chunky pressable button; it sinks into its shadow when clicked */
+  /* inked and pressable: it pushes into its solid offset when clicked */
   .btn {
     display: inline-block;
-    border: 3px solid var(--ink);
-    box-shadow: 4px 4px 0 var(--ink);
-    padding: 0.7rem 1.5rem;
-    font-family: var(--font-luckiest-guy), sans-serif;
-    font-size: 1.15rem;
-    letter-spacing: 0.03em;
-    line-height: 1.2;
+    border: 2px solid var(--ink);
+    box-shadow: 3px 3px 0 var(--ink);
+    padding: 0.8rem 1.6rem;
+    color: var(--ink);
+    font-family: var(--font-anton), Impact, sans-serif;
+    font-size: 1.0625rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    line-height: 1.1;
+    text-transform: uppercase;
     transition: transform 80ms ease, box-shadow 80ms ease;
   }
   .btn:hover {
-    transform: translate(-1px, -1px);
-    box-shadow: 5px 5px 0 var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+  .btn:focus-visible {
+    box-shadow: 0 0 0 3px var(--ink);
   }
   .btn:active {
-    transform: translate(4px, 4px);
+    transform: translate(3px, 3px);
     box-shadow: 0 0 0 var(--ink);
+  }
+  .btn-nav {
+    padding: 0.7rem 1rem;
+    white-space: nowrap;
+  }
+
+  .home-wrap {
+    margin-inline: auto;
+    max-width: 76rem;
+    padding-inline: 1rem;
+  }
+  .section-gap {
+    margin-top: 5rem;
+  }
+
+  /* the one h1: key plate over a misregistered second ink */
+  .headliner {
+    font-family: var(--font-alfa-slab), serif;
+    font-size: clamp(1.9rem, 11.2vw, 3.25rem);
+    line-height: 0.98;
+    letter-spacing: 0.01em;
+    text-shadow: 3px 3px 0 var(--orange);
+  }
+  .billing {
+    font-family: var(--font-anton), Impact, sans-serif;
+    font-size: 1.75rem;
+    line-height: 1.1;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-wrap: balance;
+  }
+
+  .edition-tag {
+    border-radius: 2px;
+    background: var(--ink);
+    padding: 0.25rem 0.6rem;
+    color: var(--stock);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+
+  .text-link {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  .text-link:hover {
+    text-decoration-thickness: 4px;
+  }
+
+  .nav-link,
+  .nav-menu summary {
+    display: block;
+    padding-block: 0.65rem;
+    font-family: var(--font-anton), Impact, sans-serif;
+    font-size: 1.0625rem;
+    letter-spacing: 0.08em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+  }
+  .nav-link:hover {
+    color: var(--gold);
+    text-decoration-line: underline;
+    text-decoration-color: var(--orange);
+  }
+  .nav-link[aria-current="page"] {
+    text-decoration-line: underline;
+    text-decoration-color: var(--gold);
+  }
+  .nav-menu summary {
+    cursor: pointer;
+    list-style: none;
+    padding-inline: 0.25rem;
+  }
+  .nav-menu summary::-webkit-details-marker {
+    display: none;
+  }
+  .nav-menu .nav-link {
+    padding-block: 0.9rem;
+    font-size: 1.375rem;
+  }
+
+  /* color plates sit slightly off the key plate, then settle once on load */
+  .plate {
+    transform: translate(6px, 5px);
+    animation: register 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+}
+
+@keyframes register {
+  from {
+    transform: translate(26px, 18px);
+  }
+}
+
+@media (min-width: 640px) {
+  .home-wrap {
+    padding-inline: 1.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .headliner {
+    font-size: 5rem;
+    line-height: 0.95;
+  }
+  .billing {
+    font-size: 2.5rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .btn {
     transition: none;
+  }
+  .plate {
+    animation: none;
   }
 }

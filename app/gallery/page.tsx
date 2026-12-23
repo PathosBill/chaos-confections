@@ -87,7 +87,7 @@ export default function GalleryPage() {
           Want something like this for your next occasion? Tell us what
           you&apos;re celebrating and we&apos;ll bake it.
         </p>
-        <Link href="/contact" className="btn bg-red text-paper">
+        <Link href="/contact" className="btn bg-red text-ink">
           Order a cake
         </Link>
       </div>
