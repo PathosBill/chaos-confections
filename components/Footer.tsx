@@ -3,44 +3,43 @@ import SocialBadges from "@/components/SocialBadges";
 
 export default function Footer() {
   return (
-    <footer className="mt-16 border-t-4 border-ink bg-blue text-paper">
-      <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 sm:grid-cols-2">
-        <div className="flex items-start gap-3">
-          <Image
-            src="/logo.jpg"
-            alt="Chaos Confections"
-            width={48}
-            height={48}
-            className="rounded-full border-3 border-ink"
-          />
-          <div>
-            <p className="font-display text-xl tracking-wide text-yellow">
-              Chaos Confections
-            </p>
-            <p className="mt-2">
-              A little chaos…a lot of YUM!
-            </p>
-            <div className="mt-4">
-              <SocialBadges />
+    <footer className="bg-ink text-stock">
+      <div className="mx-auto grid max-w-[76rem] gap-10 px-4 py-14 sm:px-7 md:grid-cols-[1fr_auto]">
+        <div>
+          <div className="flex items-center gap-4">
+            <Image
+              src="/logo.jpg"
+              alt=""
+              width={56}
+              height={56}
+              className="rounded-full"
+            />
+            <div>
+              <p className="font-display text-2xl leading-none">Chaos Confections</p>
+              <p className="mt-2">A little chaos…a lot of YUM!</p>
             </div>
+          </div>
+          <div className="mt-6">
+            <SocialBadges />
           </div>
         </div>
         <div>
-          <p className="font-display text-lg tracking-wide text-yellow">Contact me</p>
+          <p className="font-billing text-[1.375rem] uppercase tracking-wider">Contact me</p>
           <p className="mt-2">
-            <a href="tel:+16144486191" className="underline decoration-2 underline-offset-4 hover:text-yellow">
+            <a href="tel:+16144486191" className="text-link">
               (614) 448-6191
             </a>
           </p>
-          <p className="break-all">
-            <a href="mailto:chaosconfectionsatx@gmail.com" className="underline decoration-2 underline-offset-4 hover:text-yellow">
+          <p className="mt-2 [overflow-wrap:anywhere]">
+            <a href="mailto:chaosconfectionsatx@gmail.com" className="text-link">
               chaosconfectionsatx@gmail.com
             </a>
           </p>
         </div>
       </div>
-      <div className="border-t-4 border-ink bg-ink px-6 py-3 text-center text-sm text-paper/80">
-        © 2026 Chaos Confections. All rights reserved.
+      <div className="mx-auto flex max-w-[76rem] flex-wrap justify-between gap-x-8 gap-y-1 px-4 pb-8 text-sm sm:px-7">
+        <p>Printed in Crestview, Austin, TX</p>
+        <p>© 2026 Chaos Confections. All rights reserved.</p>
       </div>
     </footer>
   );

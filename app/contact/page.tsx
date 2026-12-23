@@ -36,7 +36,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <dt className="font-bold">Email</dt>
-                <dd className="break-all">
+                <dd className="text-[0.95rem] [overflow-wrap:anywhere] sm:text-lg">
                   <a href={`mailto:${EMAIL}`} className="underline decoration-2 underline-offset-4 hover:text-red">
                     {EMAIL}
                   </a>
@@ -54,7 +54,7 @@ export default function ContactPage() {
           </div>
 
           <div>
-            <h2 className="caption bg-cyan font-display text-xl normal-case">Send a message</h2>
+            <h2 className="caption font-display text-xl normal-case">Send a message</h2>
             <ContactForm />
           </div>
         </div>

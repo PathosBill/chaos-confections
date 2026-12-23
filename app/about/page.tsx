@@ -125,7 +125,7 @@ export default function AboutPage() {
         gridClassName="mt-6 grid grid-cols-2 items-start gap-4 sm:grid-cols-5 sm:gap-4"
       />
 
-      <div className="panel halftone mt-16 bg-red p-5 text-paper">
+      <div className="panel halftone mt-16 bg-red p-5 text-ink">
         <h3 className="font-display text-xl leading-tight tracking-wide">
           Baked from scratch, every time
         </h3>

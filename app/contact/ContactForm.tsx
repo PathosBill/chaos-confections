@@ -59,7 +59,7 @@ export default function ContactForm() {
       </div>
       <button
         type="submit"
-        className="btn bg-red text-paper"
+        className="btn bg-red text-ink"
       >
         Send It
       </button>
